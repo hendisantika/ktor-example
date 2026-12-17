@@ -1,7 +1,7 @@
 val kotlin_version = "2.5.0"
 val logback_version = "1.6.8"
 val postgresql_driver_version = "42.7.15"
-val exposed_version = "1.6.1"
+val exposed_version = "1.6.2"
 val testcontainers_version = "1.21.4"
 
 plugins {
